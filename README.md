@@ -58,7 +58,8 @@ python main.py
 
 \## Demo Video
 
-(Drive link will be added here)
+https://drive.google.com/file/d/1pNPcst_cAHObWXNPKNX297OfGkBeqeno/view?usp=drive_link
+
 
 
 
